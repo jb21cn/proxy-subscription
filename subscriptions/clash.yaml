@@ -30,6 +30,7 @@ proxies:
   network: tcp
   port: 11371
   server: 64.204.147.69
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -58,7 +59,6 @@ proxies:
   network: tcp
   port: 1270
   server: 64.204.147.161
-  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -68,6 +68,7 @@ proxies:
   network: tcp
   port: 1270
   server: 64.204.147.89
+  servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -81,6 +82,135 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸[openproxylist.com] vmess-US
+  network: tcp
+  port: 11371
+  server: 193.151.161.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸[openproxylist.com] vmess-US
+  network: tcp
+  port: 1270
+  server: 38.91.100.98
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸[openproxylist.com] vmess-US
+  network: tcp
+  port: 1270
+  server: 169.197.140.212
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇳🇱[openproxylist.com] vmess-NL
+  network: tcp
+  port: 11371
+  server: 95.155.131.60
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇳🇱[openproxylist.com] vmess-NL
+  network: tcp
+  port: 1270
+  server: 147.90.31.26
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇪🇸[openproxylist.com] vmess-ES
+  network: tcp
+  port: 1270
+  server: 151.247.78.71
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭[openproxylist.com] vmess-CH
+  network: tcp
+  port: 1270
+  server: 186.190.215.48
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭[openproxylist.com] vmess-CH
+  network: tcp
+  port: 11371
+  server: 178.83.209.78
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭[openproxylist.com] vmess-CH
+  network: tcp
+  port: 1270
+  server: 186.190.215.237
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪[openproxylist.com] vmess-BE
+  network: tcp
+  port: 11371
+  server: 82.152.192.108
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇬🇧[openproxylist.com] vmess-GB
+  network: tcp
+  port: 1270
+  server: 38.114.120.97
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇺🇸[openproxylist.com] vmess-US
+  network: tcp
+  port: 1270
+  server: 45.43.206.125
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇧🇪[openproxylist.com] vmess-BE
+  network: tcp
+  port: 1270
+  server: 82.152.192.31
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇯🇵[openproxylist.com] vmess-JP
+  network: ws
+  port: 8081
+  server: 168.110.63.247
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  ws-opts:
+    headers: {}
+    path: /vless
 - alterId: 0
   cipher: auto
   name: 🇮🇹[openproxylist.com] vmess-IT
@@ -102,6 +232,20 @@ proxy-groups:
   - 🇩🇪[openproxylist.com] vmess-DE
   - 🇩🇪[openproxylist.com] vmess-DE
   - 🇩🇪[openproxylist.com] vmess-DE
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇳🇱[openproxylist.com] vmess-NL
+  - 🇳🇱[openproxylist.com] vmess-NL
+  - 🇪🇸[openproxylist.com] vmess-ES
+  - 🇨🇭[openproxylist.com] vmess-CH
+  - 🇨🇭[openproxylist.com] vmess-CH
+  - 🇨🇭[openproxylist.com] vmess-CH
+  - 🇧🇪[openproxylist.com] vmess-BE
+  - 🇬🇧[openproxylist.com] vmess-GB
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇧🇪[openproxylist.com] vmess-BE
+  - 🇯🇵[openproxylist.com] vmess-JP
   - 🇮🇹[openproxylist.com] vmess-IT
   type: select
 - interval: 300
@@ -115,6 +259,20 @@ proxy-groups:
   - 🇩🇪[openproxylist.com] vmess-DE
   - 🇩🇪[openproxylist.com] vmess-DE
   - 🇩🇪[openproxylist.com] vmess-DE
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇳🇱[openproxylist.com] vmess-NL
+  - 🇳🇱[openproxylist.com] vmess-NL
+  - 🇪🇸[openproxylist.com] vmess-ES
+  - 🇨🇭[openproxylist.com] vmess-CH
+  - 🇨🇭[openproxylist.com] vmess-CH
+  - 🇨🇭[openproxylist.com] vmess-CH
+  - 🇧🇪[openproxylist.com] vmess-BE
+  - 🇬🇧[openproxylist.com] vmess-GB
+  - 🇺🇸[openproxylist.com] vmess-US
+  - 🇧🇪[openproxylist.com] vmess-BE
+  - 🇯🇵[openproxylist.com] vmess-JP
   - 🇮🇹[openproxylist.com] vmess-IT
   type: url-test
   url: http://www.gstatic.com/generate_204
